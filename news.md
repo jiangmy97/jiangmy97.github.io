@@ -6,8 +6,11 @@
 
 # News and Updates
 ## 2026
-#### *27 Oct 2026* - **Recruiting RTH-ITF Postdoctoral Fellows**
-We are seeking researchers to join an industry-collaborative project on **high-performance motors for humanoid robot joints**. The position offers a monthly salary allowance of up to HKD 35,000, plus a HKD 10,000 monthly living allowance, for up to 36 months. **[Check here](opening.md#pdf-applications)** for more information. 
+#### *29 Oct 2026* - **New Innovation and Technology Fund awarded and recruiting RTH-ITF Postdoctoral Fellows**
+
+Excited to share that the project **“Axial-Flux Dual-Rotor Humanoid Robot Leg Joint Motor”** has been approved under the **[Innovation and Technology Support Programme (ITSP)](https://www.itf.gov.hk/en/project-search/project-profile/index.html?ReferenceNo=ITS/022/26FX) from ITC!**
+
+We are seeking **postdoctoral researchers** to join this industry-collaborative project. The position offers a monthly salary allowance of up to **HKD 35,000**, plus a **HKD 10,000** monthly living allowance, for up to 36 months. **[Check here](opening.md#pdf-applications)** for more information. 
 
 #### *28 Jul 2026* - **Attend the 1st council meeting of the International Science and Technology Innovation Service Alliance for New Energy and Intelligent Vehicles (新能源智能汽车国际科技创新服务联盟第一届理事会)**
 
