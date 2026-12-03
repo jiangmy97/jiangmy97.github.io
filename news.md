@@ -7,7 +7,7 @@
 # News and Updates
 ## 2026
 
-#### *03 Dec 2026* - **Zixu's confirmation**
+#### *02 Dec 2026* - **Zixu's confirmation**
   Congrats to Zixu for passing the confirmation, becoming a PhD candidate! 
 
   Special thanks to Prof. Zi-qiang Zhu and Prof. Wei Liu serving as the assesment panel.
