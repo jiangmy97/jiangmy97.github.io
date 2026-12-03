@@ -6,8 +6,27 @@
 
 # News and Updates
 ## 2026
+#### *03 Dec 2026* - **Zixu's confirmation**
+  Congrats to Zixu for passing the confirmation, becoming a PhD candidate! 
+
+  Special thanks to Prof. Zi-qiang Zhu and Prof. Wei Liu serving as the assesment panel.
+
+  <img src="/assets/news/ZixuConfirmation.png" width="451mm" height="339mm">
+
+#### *24-27 Nov 2026* - **Attend ICEMS 2027 at Singapore**
+  Attend ICEMS 2026 as Session Chair and visited Nanyang Technology University. 
+
+  Many thanks to Dr. Yuxiang Zhong's guide at NTU!
+
+  <img src="/assets/news/icems2027.png" width="503mm" height="440mm">
+
 #### *27 Oct 2026* - **Recruiting RTH-ITF Postdoctoral Fellows**
 We are seeking researchers to join an industry-collaborative project on **high-performance motors for humanoid robot joints**. The position offers a monthly salary allowance of up to HKD 35,000, plus a HKD 10,000 monthly living allowance, for up to 36 months. **[Check here](opening.md#pdf-applications)** for more information. 
+
+#### *17 Aug 2026* - **Zhouyang's confirmation**
+  Congrats to Zhouyang for passing the confirmation, becoming an MPhil candidate!
+
+  Special thanks to Prof. Qin Wang and Dr. Hui Wang serving as the assesment panel. 
 
 #### *28 Jul 2026* - **Attend the 1st council meeting of the International Science and Technology Innovation Service Alliance for New Energy and Intelligent Vehicles (新能源智能汽车国际科技创新服务联盟第一届理事会)**
 
