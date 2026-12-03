@@ -6,6 +6,7 @@
 
 # News and Updates
 ## 2026
+
 #### *03 Dec 2026* - **Zixu's confirmation**
   Congrats to Zixu for passing the confirmation, becoming a PhD candidate! 
 
@@ -20,8 +21,12 @@
 
   <img src="/assets/news/icems2027.png" width="503mm" height="440mm">
 
-#### *27 Oct 2026* - **Recruiting RTH-ITF Postdoctoral Fellows**
-We are seeking researchers to join an industry-collaborative project on **high-performance motors for humanoid robot joints**. The position offers a monthly salary allowance of up to HKD 35,000, plus a HKD 10,000 monthly living allowance, for up to 36 months. **[Check here](opening.md#pdf-applications)** for more information. 
+#### *29 Oct 2026* - **New Innovation and Technology Fund awarded and recruiting RTH-ITF Postdoctoral Fellows**
+
+Excited to share that the project **“Axial-Flux Dual-Rotor Humanoid Robot Leg Joint Motor”** has been approved under the **[Innovation and Technology Support Programme (ITSP)](https://www.itf.gov.hk/en/project-search/project-profile/index.html?ReferenceNo=ITS/022/26FX) from ITC!**
+
+We are seeking **postdoctoral researchers** to join this industry-collaborative project. The position offers a monthly salary allowance of up to **HKD 35,000**, plus a **HKD 10,000** monthly living allowance, for up to 36 months. **[Check here](opening.md#pdf-applications)** for more information. 
+
 
 #### *17 Aug 2026* - **Zhouyang's confirmation**
   Congrats to Zhouyang for passing the confirmation, becoming an MPhil candidate!
