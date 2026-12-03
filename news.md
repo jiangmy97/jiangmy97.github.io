@@ -23,9 +23,9 @@
 
 #### *29 Oct 2026* - **New Innovation and Technology Fund awarded and recruiting RTH-ITF Postdoctoral Fellows**
 
-Excited to share that the project **“Axial-Flux Dual-Rotor Humanoid Robot Leg Joint Motor”** has been approved under the **[Innovation and Technology Support Programme (ITSP)](https://www.itf.gov.hk/en/project-search/project-profile/index.html?ReferenceNo=ITS/022/26FX) from ITC!**
+  Excited to share that the project **“Axial-Flux Dual-Rotor Humanoid Robot Leg Joint Motor”** has been approved under the **[Innovation and Technology Support Programme (ITSP)](https://www.itf.gov.hk/en/project-search/project-profile/index.html?ReferenceNo=ITS/022/26FX) from ITC!**
 
-We are seeking **postdoctoral researchers** to join this industry-collaborative project. The position offers a monthly salary allowance of up to **HKD 35,000**, plus a **HKD 10,000** monthly living allowance, for up to 36 months. **[Check here](opening.md#pdf-applications)** for more information. 
+  We are seeking **postdoctoral researchers** to join this industry-collaborative project. The position offers a monthly salary allowance of up to **HKD 35,000**, plus a **HKD 10,000** monthly living allowance, for up to 36 months. **[Check here](opening.md#pdf-applications)** for more information. 
 
 
 #### *17 Aug 2026* - **Zhouyang's confirmation**
